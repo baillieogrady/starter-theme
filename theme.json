@@ -1,0 +1,56 @@
+{
+  "$schema": "https://schemas.wp.org/wp/6.9/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "layout": {
+      "contentSize": "720px",
+      "wideSize": "1200px"
+    },
+    "color": {
+      "defaultPalette": false,
+      "defaultGradients": false,
+      "palette": [
+        { "slug": "primary", "name": "Primary", "color": "#171717" },
+        { "slug": "secondary", "name": "Secondary", "color": "#737373" },
+        { "slug": "background", "name": "Background", "color": "#ffffff" },
+        { "slug": "surface", "name": "Surface", "color": "#f5f5f5" }
+      ]
+    },
+    "typography": {
+      "fluid": true,
+      "fontFamilies": [
+        {
+          "slug": "body",
+          "name": "Body",
+          "fontFamily": "Arial, Helvetica, sans-serif"
+        }
+      ]
+    },
+    "spacing": {
+      "units": ["px", "rem", "%", "vw"],
+      "spacingSizes": [
+        { "slug": "small", "name": "Small", "size": "1rem" },
+        { "slug": "medium", "name": "Medium", "size": "2rem" },
+        { "slug": "large", "name": "Large", "size": "4rem" }
+      ]
+    }
+  },
+  "styles": {
+    "color": {
+      "text": "var(--wp--preset--color--primary)",
+      "background": "var(--wp--preset--color--background)"
+    },
+    "typography": {
+      "fontFamily": "var(--wp--preset--font-family--body)",
+      "lineHeight": "1.5"
+    },
+    "elements": {
+      "link": {
+        "color": {
+          "text": "inherit"
+        }
+      }
+    }
+  }
+}

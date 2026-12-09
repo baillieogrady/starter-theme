@@ -1,0 +1,43 @@
+/*
+ * Starter Theme — frontend styles
+ * Keep project-specific component styles here.
+ */
+
+/* Box sizing */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Base */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+}
+
+/* Media */
+img,
+video,
+iframe {
+  max-width: 100%;
+}
+
+img,
+video {
+  height: auto;
+}
+
+/* Layout */
+.wp-site-blocks {
+  min-height: 100vh;
+}
+
+.wp-block-group {
+  min-width: 0;
+}
+
+/* Add project-specific styles below. */

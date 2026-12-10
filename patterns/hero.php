@@ -1,7 +1,7 @@
 <?php
 /**
  * Title: Simple hero
- * Slug: starter-theme/hero
+ * Slug: starter-block-theme/hero
  * Categories: featured
  * Viewport width: 1200
  * Inserter: yes

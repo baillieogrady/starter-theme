@@ -1,7 +1,7 @@
 <?php
 /**
  * Title: Simple content grid
- * Slug: starter-theme/content-grid
+ * Slug: starter-block-theme/content-grid
  * Categories: columns
  * Viewport width: 1200
  * Inserter: yes

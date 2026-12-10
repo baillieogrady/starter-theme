@@ -1,4 +1,4 @@
-# Starter Theme
+# Starter Block Theme
 
 A minimal WordPress block theme for starting custom website projects. It provides
 the base templates, global design settings, and a couple of native block
@@ -11,8 +11,8 @@ patterns, while leaving project-specific design and content to each build.
 
 ## Installation
 
-Copy the `starter-theme` directory into `wp-content/themes/`, then activate
-**Starter Theme** from **Appearance → Themes** in the WordPress admin.
+Copy the `starter-block-theme` directory into `wp-content/themes/`, then activate
+**Starter Block Theme** from **Appearance → Themes** in the WordPress admin.
 
 ## Companion blocks plugin
 
@@ -37,8 +37,8 @@ works without the plugin.
 
 ## Included patterns
 
-- **Simple hero** (`starter-theme/hero`): a heading, introduction, and button.
-- **Simple content grid** (`starter-theme/content-grid`): a heading and three-column content section.
+- **Simple hero** (`starter-block-theme/hero`): a heading, introduction, and button.
+- **Simple content grid** (`starter-block-theme/content-grid`): a heading and three-column content section.
 
 ## Customizing the theme
 
